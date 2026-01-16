@@ -35,7 +35,7 @@ def cadastro():
                 dados["Sexo"] = "Feminino"
                 break
             else:
-                print('\033[31mDado inválido! Digite "M" para masculino ou "F" para feminino.\033[0m')
+                print('\033[31mResposta inválida! Digite "M" para Masculino ou "F" para Feminino.\033[0m')
 
         lista_dicionarios.append(dados.copy())
         
