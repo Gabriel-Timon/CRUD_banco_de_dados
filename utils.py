@@ -30,7 +30,7 @@ def exportar_xlsx(lista, nome_arquivo="cadastros.xlsx"):
         if confirmar == "S" or confirmar == "N":
             break
         else:
-            print('\033[31mResposta inválida! Digite "S" para confirmar ou "N" para cancelar.\033[0m')
+            print('\033[31mInválido! Digite "S" para confirmar ou "N" para cancelar.\033[0m')
         
     if confirmar == "S":
         documentos = path.join(path.expanduser("~"), "Documents")
